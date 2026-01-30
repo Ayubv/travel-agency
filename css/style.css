@@ -1,0 +1,53 @@
+
+  .carousel-item img{
+  height: 400px;
+  object-fit: cover;
+}  
+
+
+.myfeed img{
+  height: 180px;
+  object-fit: cover;
+}
+
+.myfeed{
+  border-radius: 12px;
+  transition: transform 0.3s;
+}
+
+.myfeed:hover{
+  transform: translateY(-5px);
+}
+.mygallery img{
+  height: 300px;
+  object-fit: cover;
+}
+
+.mygallery{
+  border-radius: 12px;
+  transition: transform 0.3s;
+}
+
+.mygallery:hover{
+  transform: translateY(-5px);
+}
+.mynav{
+    background-color: #eb4d4b;
+}
+.mynav{
+    background-color: #eb4d4b;
+}.mynav ul li a{
+    color:#fff
+}
+
+
+
+  a:hover {
+    /* --bs-link-color-rgb: var(--bs-link-hover-color-rgb); */
+    
+    background: #1051de;
+    color:#fff !important
+} 
+.mynav{
+  padding: 0px;
+}
